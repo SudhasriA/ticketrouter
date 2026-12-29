@@ -120,6 +120,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/Sudhasri/ticketrouter:latest
-            ghcr.io/Sudhasri/ticketrouter:${{ github.sha }}
+            ghcr.io/sudhasria/ticketrouter:latest
+            ghcr.io/sudhasria/ticketrouter:${{ github.sha }}
 
